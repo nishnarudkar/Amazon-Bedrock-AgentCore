@@ -27,8 +27,15 @@
             }
           }
         },
+        "onlineEvalConfigs": {
+          "QualityMonitor": {
+            "onlineEvaluationConfigId": "CustomerSupport_QualityMonitor-TcflVy4g4H",
+            "onlineEvaluationConfigArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:online-evaluation-config/CustomerSupport_QualityMonitor-TcflVy4g4H",
+            "agent": "CustomerSupport"
+          }
+        },
         "stackName": "AgentCore-CustomerSupport-default",
-        "deployHash": "eba6ed787d980efc"
+        "deployHash": "965c7bc55b52f3bd"
       }
     }
   }
