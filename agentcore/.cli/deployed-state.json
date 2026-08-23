@@ -23,6 +23,9 @@
             "targets": {
               "WarrantyCheck": {
                 "targetId": "WQ7K8EXAA7"
+              },
+              "ProcessRefund": {
+                "targetId": "Q4QHPKLVGF"
               }
             }
           }
@@ -34,8 +37,26 @@
             "agent": "CustomerSupport"
           }
         },
+        "policyEngines": {
+          "CustomerSupportPolicyEngine": {
+            "policyEngineId": "CustomerSupport_CustomerSupportPolicyEngine-9bdc7aowri",
+            "policyEngineArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:policy-engine/CustomerSupport_CustomerSupportPolicyEngine-9bdc7aowri"
+          }
+        },
+        "policies": {
+          "CustomerSupportPolicyEngine/refund_limit_policy": {
+            "policyId": "refund_limit_policy-o5s6zuigdo",
+            "policyArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:policy-engine/CustomerSupport_CustomerSupportPolicyEngine-9bdc7aowri/policy/refund_limit_policy-o5s6zuigdo",
+            "engineName": "CustomerSupportPolicyEngine"
+          },
+          "CustomerSupportPolicyEngine/warranty_check_policy": {
+            "policyId": "warranty_check_policy-y7b8jqr58a",
+            "policyArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:policy-engine/CustomerSupport_CustomerSupportPolicyEngine-9bdc7aowri/policy/warranty_check_policy-y7b8jqr58a",
+            "engineName": "CustomerSupportPolicyEngine"
+          }
+        },
         "stackName": "AgentCore-CustomerSupport-default",
-        "deployHash": "965c7bc55b52f3bd"
+        "deployHash": "27a10d9845be90b8"
       }
     }
   }
