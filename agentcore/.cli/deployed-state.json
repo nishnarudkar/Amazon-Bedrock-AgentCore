@@ -16,19 +16,19 @@
           }
         },
         "gateways": {
-          "my-gateway": {
-            "gatewayId": "customersupport-my-gateway-j9oltnsaqn",
-            "gatewayArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:gateway/customersupport-my-gateway-j9oltnsaqn",
-            "gatewayUrl": "https://customersupport-my-gateway-j9oltnsaqn.gateway.bedrock-agentcore.us-east-1.amazonaws.com",
+          "my-gateway-secure": {
+            "gatewayId": "customersupport-my-gateway-secure-mani64qydv",
+            "gatewayArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:gateway/customersupport-my-gateway-secure-mani64qydv",
+            "gatewayUrl": "https://customersupport-my-gateway-secure-mani64qydv.gateway.bedrock-agentcore.us-east-1.amazonaws.com",
             "targets": {
               "WarrantyCheck": {
-                "targetId": "WWOMUHVHT4"
+                "targetId": "WQ7K8EXAA7"
               }
             }
           }
         },
         "stackName": "AgentCore-CustomerSupport-default",
-        "deployHash": "7545247f333dbffc"
+        "deployHash": "eba6ed787d980efc"
       }
     }
   }
