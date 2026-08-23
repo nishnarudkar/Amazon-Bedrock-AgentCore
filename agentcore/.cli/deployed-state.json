@@ -21,13 +21,20 @@
             "gatewayArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:gateway/customersupport-my-gateway-secure-mani64qydv",
             "gatewayUrl": "https://customersupport-my-gateway-secure-mani64qydv.gateway.bedrock-agentcore.us-east-1.amazonaws.com",
             "targets": {
-              "WarrantyCheck": {
-                "targetId": "WQ7K8EXAA7"
-              },
               "ProcessRefund": {
                 "targetId": "Q4QHPKLVGF"
+              },
+              "WarrantyCheck": {
+                "targetId": "WQ7K8EXAA7"
               }
             }
+          }
+        },
+        "credentials": {
+          "gateway-egress-oauth": {
+            "credentialProviderArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:token-vault/default/oauth2credentialprovider/gateway-egress-oauth",
+            "clientSecretArn": "arn:aws:secretsmanager:us-east-1:687710858151:secret:bedrock-agentcore-identity!default/oauth2/gateway-egress-oauth-31cd09fb-zgkrRV",
+            "callbackUrl": "https://bedrock-agentcore.us-east-1.amazonaws.com/identities/oauth2/callback/ae889ba2-d3e6-460b-991d-741642b30391"
           }
         },
         "onlineEvalConfigs": {
@@ -55,8 +62,19 @@
             "engineName": "CustomerSupportPolicyEngine"
           }
         },
+        "harnesses": {
+          "OrderResearchAgent": {
+            "harnessId": "CustomerSupport_OrderResearchAgent-jr9kD3XPu0",
+            "harnessArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:harness/CustomerSupport_OrderResearchAgent-jr9kD3XPu0",
+            "roleArn": "arn:aws:iam::687710858151:role/CustomerSupport_OrderResearchAgent",
+            "status": "READY",
+            "harnessVersion": 2,
+            "agentRuntimeArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:runtime/harness_CustomerSupport_OrderResearchAgent-TsiZ8zCZ6X",
+            "provisioner": "cloudformation"
+          }
+        },
         "stackName": "AgentCore-CustomerSupport-default",
-        "deployHash": "27a10d9845be90b8"
+        "deployHash": "e357bb93e2a405fe"
       }
     }
   }
