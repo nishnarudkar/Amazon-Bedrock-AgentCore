@@ -1,3 +1,17 @@
 {
-  "targets": {}
+  "targets": {
+    "default": {
+      "resources": {
+        "runtimes": {
+          "CustomerSupport": {
+            "runtimeId": "CustomerSupport_CustomerSupport-d4zQpi2n8s",
+            "runtimeArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:runtime/CustomerSupport_CustomerSupport-d4zQpi2n8s",
+            "roleArn": "arn:aws:iam::687710858151:role/AgentCore-CustomerSupport-ApplicationAgentCustomerS-eMQLsRh35Ezq"
+          }
+        },
+        "stackName": "AgentCore-CustomerSupport-default",
+        "deployHash": "099824dbc32b6347"
+      }
+    }
+  }
 }
