@@ -9,8 +9,14 @@
             "roleArn": "arn:aws:iam::687710858151:role/AgentCore-CustomerSupport-ApplicationAgentCustomerS-eMQLsRh35Ezq"
           }
         },
+        "memories": {
+          "SharedMemory": {
+            "memoryId": "CustomerSupport_SharedMemory-yp2GdY5Ta8",
+            "memoryArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:memory/CustomerSupport_SharedMemory-yp2GdY5Ta8"
+          }
+        },
         "stackName": "AgentCore-CustomerSupport-default",
-        "deployHash": "099824dbc32b6347"
+        "deployHash": "69286c02f759e41e"
       }
     }
   }
