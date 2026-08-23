@@ -68,13 +68,31 @@
             "harnessArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:harness/CustomerSupport_OrderResearchAgent-jr9kD3XPu0",
             "roleArn": "arn:aws:iam::687710858151:role/CustomerSupport_OrderResearchAgent",
             "status": "READY",
-            "harnessVersion": 2,
+            "harnessVersion": 3,
             "agentRuntimeArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:runtime/harness_CustomerSupport_OrderResearchAgent-TsiZ8zCZ6X",
+            "provisioner": "cloudformation"
+          },
+          "PersistentReportAgent": {
+            "harnessId": "CustomerSupport_PersistentReportAgent-T0lYFuFC7h",
+            "harnessArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:harness/CustomerSupport_PersistentReportAgent-T0lYFuFC7h",
+            "roleArn": "arn:aws:iam::687710858151:role/CustomerSupport_PersistentReportAgent",
+            "status": "READY",
+            "harnessVersion": 1,
+            "agentRuntimeArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:runtime/harness_CustomerSupport_PersistentReportAgent-egrGSwAxTa",
+            "provisioner": "cloudformation"
+          },
+          "ContainerAgent": {
+            "harnessId": "CustomerSupport_ContainerAgent-NM1lIUWvjY",
+            "harnessArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:harness/CustomerSupport_ContainerAgent-NM1lIUWvjY",
+            "roleArn": "arn:aws:iam::687710858151:role/CustomerSupport_ContainerAgent",
+            "status": "READY",
+            "harnessVersion": 1,
+            "agentRuntimeArn": "arn:aws:bedrock-agentcore:us-east-1:687710858151:runtime/harness_CustomerSupport_ContainerAgent-04F6bWDEUn",
             "provisioner": "cloudformation"
           }
         },
         "stackName": "AgentCore-CustomerSupport-default",
-        "deployHash": "e357bb93e2a405fe"
+        "deployHash": "8dec73a1fc245cf3"
       }
     }
   }
